@@ -1,0 +1,31 @@
+{
+  "start": "2026-04-01",
+  "end": "2026-04-30",
+  "threshold": 5000,
+  "purchases": [
+    {
+      "date": "2026-04-02",
+      "amount": 3000,
+      "returned": 500,
+      "eligible": true
+    },
+    {
+      "date": "2026-04-30",
+      "amount": 2000,
+      "returned": 0,
+      "eligible": true
+    },
+    {
+      "date": "2026-04-25",
+      "amount": 900,
+      "returned": 0,
+      "eligible": false
+    },
+    {
+      "date": "2026-05-02",
+      "amount": 1000,
+      "returned": 0,
+      "eligible": true
+    }
+  ]
+}

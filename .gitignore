@@ -1,0 +1,8 @@
+*
+!.gitignore
+!README.md
+!README.en.md
+!guide.md
+!tool.mjs
+!test.mjs
+!example.json
